@@ -92,7 +92,7 @@ The response is rewritten with the inverse `token → value` map, and the mappin
 ### Install
 
 ```bash
-git clone https://github.com/spak2005/AI_privacy_layer.git && cd AI_privacy_layer
+git clone https://github.com/spakcity/AI_privacy_layer.git && cd AI_privacy_layer
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python -m spacy download en_core_web_sm
